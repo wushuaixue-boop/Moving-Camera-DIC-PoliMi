@@ -1,0 +1,22 @@
+{
+  "equation": "Z = a X + b Y + c in tag 2 world coordinates (mm)",
+  "a_b_c": [
+    -0.02194288735758402,
+    -0.0012916891371065786,
+    -3.416531725493019
+  ],
+  "reference_files": [
+    "IMG_20261209_172506.jpg",
+    "IMG_20261209_172553.jpg",
+    "IMG_20261209_172637.jpg"
+  ],
+  "unique_pair_matches": 1057,
+  "front_left_tracks": 725,
+  "front_right_tracks": 332,
+  "sample_span_XY_mm": [
+    242.50132330625885,
+    17.6351399566779
+  ],
+  "depth_residual_rms_mm": 0.31006695195172745,
+  "depth_residual_p95_abs_mm": 0.6005372895516562
+}
